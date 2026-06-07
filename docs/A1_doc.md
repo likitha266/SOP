@@ -1,0 +1,32 @@
+# A1: CoinGecko
+
+## Auth Method
+none
+
+## Rate Limit
+Provider-specific fair use; cache-first dashboard access | Free tier constraint: respected through TTL and retry/backoff policy
+
+## Retry Policy
+TTL: 300 | Backoff: exponential | Max retries: 3
+
+## Response Schema
+Key fields extracted:
+- endpoint_id: string - endpoint identifier
+- provider: string - source provider name
+- metric.key: string - SOP trigger metric
+- metric.value: number - current computed value
+- series: array - chart-ready time series
+- rows: array - table-ready records
+
+## SOP This Powers
+SOP ID: TREASURY-REVIEW-001
+SOP Name: Treasury Reserve Review SOP
+Trigger Condition: crypto_max_24h_change_pct > 10
+Assignee: Charan
+SLA: 4 hours
+
+## Fallback Provider
+N/A
+
+## Notes
+Secrets are loaded from environment variables only. The widget shows last-updated and stale-cache state. Scraping endpoints include ToS and robots.txt notes in YAML configs.

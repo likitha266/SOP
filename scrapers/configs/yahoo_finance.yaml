@@ -1,0 +1,11 @@
+name: yahoo_finance
+enabled: false
+user_agent: "SOP-Audit-Bot/1.0 your-name your-email@elevatebox.com"
+rate_limit_seconds: 2
+robots_txt_url: "https://finance.yahoo.com/robots.txt"
+robots_txt_allowed: true
+selectors:
+  - name: primary_content
+    css: "body"
+cache_ttl_seconds: 3600
+tos_notes: "Yahoo Finance ToS restricts automated access. This scraper is for training/development only. In production, replace with Alpha Vantage (B1) or CoinGecko (A1) which have formal APIs. enabled: false by default."

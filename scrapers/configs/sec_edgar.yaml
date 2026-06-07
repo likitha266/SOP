@@ -1,0 +1,11 @@
+name: sec_edgar
+enabled: true
+user_agent: "SOP-Audit-Bot/1.0 your-name your-email@elevatebox.com"
+rate_limit_seconds: 0.5
+robots_txt_url: "https://www.sec.gov/robots.txt"
+robots_txt_allowed: true
+selectors:
+  - name: primary_content
+    css: "body"
+cache_ttl_seconds: 3600
+tos_notes: "SEC EDGAR allows automated access with proper User-Agent; include name and email."

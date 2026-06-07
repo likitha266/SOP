@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+httpx
+pyyaml
+apscheduler
+python-dotenv
+beautifulsoup4
+playwright
+yfinance
